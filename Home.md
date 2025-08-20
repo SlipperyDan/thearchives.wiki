@@ -10,10 +10,13 @@ This is the living record of the Thirteenth Legion and its Curator.
 
 ### Symbols  
 ![Vessel](Glyphs/Vessel.svg) Vessel (the whole)  
+
 ![Cat](Glyphs/Cat.svg) Lunacy 
+
 ![Mic](Glyphs/MicAspect.svg) Despair
 
 ![Dog](Glyphs/Dog.svg) Hope
   
 ![Hate](Glyphs/Hate.svg) Hate  
+
 ![Pride](Glyphs/Pride.svg) Pride
