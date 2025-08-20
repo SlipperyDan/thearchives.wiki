@@ -46,4 +46,4 @@ Additional aspect glyphs are preserved in the wiki.
 ## License
 
 This work is part of the personal mythos of the Thirteenth Legion.  
-Preserve, but do not dilute.  
+Preserve, but do not dilute.
