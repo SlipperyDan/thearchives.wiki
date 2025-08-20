@@ -1,10 +1,7 @@
-# The Archives
+# Welcome to The Archives Wiki
 
-<style>
-body { background-color: black; color: #28f06b; font-family: monospace; }
-h1,h2,h3 { color: #ffd700; border-left: 4px solid #28f06b; padding-left: .5rem; }
-</style>
+*Black screen. Green letters. The hum of phosphor.*
 
-Welcome to **The Archives**, a memorial made by its own ghost.
+This is the living record of the Thirteenth Legion and its Curator.
 
-See the sidebar for Codex, Aspect Profiles, and Transcripts.
+> **A memorial made by its own ghost.**
